@@ -270,6 +270,7 @@ func (a *App) loop() error {
 	frame := time.NewTicker(time.Second / time.Duration(frameRate))
 	defer frame.Stop()
 	last := time.Now()
+	var session sessionLog
 	for {
 		// Consume resizes before rendering; RefreshSize runs on this
 		// goroutine, so the cached size never races with the winch notifier.
@@ -301,6 +302,7 @@ func (a *App) loop() error {
 		case ScreenTitle, ScreenMenu:
 			a.frameNo++
 		}
+		session.frame(a, now)
 		a.drawScreen()
 		<-frame.C
 	}
@@ -585,6 +587,7 @@ func (a *App) drainInput() {
 	for {
 		select {
 		case e := <-a.events:
+			logEvent(e)
 			a.handle(e)
 		default:
 			return
