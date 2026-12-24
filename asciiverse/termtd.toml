@@ -42,10 +42,10 @@ mouse = true
 
 # 100x30, asciiverse/record-preview.sh: the title, the opening film, the lair,
 # then waves 11 and 12 in the Sunken Garden, played by asciiverse/drive.py; the
-# still is the garden with a cannonball landing among mercenaries and wizards
+# still is the lair, with Malgrath on his hoard
 [media]
 cast = "asciiverse/termtd.cast"
-thumbnail_at = 24.0
+thumbnail_at = 17.0
 
 [release]
 source = "github"
