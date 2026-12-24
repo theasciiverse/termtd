@@ -75,8 +75,8 @@ Rift, Long Halls, and Garden on one renown to open the Heart; hold the Heart too
 to open the Depths. Recruits stay unlocked on retries. The journal tracks
 campaign discoveries and memories.
 
-Campaign records, recruits, discoveries, and scores save automatically in your
-home folder. A defense in progress is not saved: quitting means starting that
+Campaign records, recruits, discoveries, and scores save automatically in
+termtd's state folder (`termtd saves` prints where). A defense in progress is not saved: quitting means starting that
 defense again. If a save fails, keep the game open and fix the reported problem.
 It retries automatically; Ctrl+L retries immediately. Quitting with unsaved
 changes requires a second quit.
@@ -88,8 +88,9 @@ Opening these details during a defense pauses it.
 
 Malformed saves get an exact recovery copy beside the original, named
 `<save filename>.corrupt-<unique suffix>`. The original stays untouched even if
-making the copy fails. Unreadable files also stay untouched. Files live in your
-home folder as `.termtd-lair.json`, `.termtd-journal.json`, and
+making the copy fails. Unreadable files also stay untouched. Files live in
+`$XDG_STATE_HOME/termtd` (`~/.local/state/termtd`; on Windows
+`%LOCALAPPDATA%\termtd`) as `.termtd-lair.json`, `.termtd-journal.json`, and
 `.termtd-hiscores.json`; older `.tdef-` files are read only when the corresponding
 current file is absent.
 

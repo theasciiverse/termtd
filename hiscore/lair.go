@@ -49,7 +49,7 @@ const HeartFloor = "heart"
 const DepthsFloor = "depths"
 
 func LairPath() (string, error) {
-	home, err := os.UserHomeDir()
+	home, err := saveDir()
 	if err != nil {
 		return "", err
 	}

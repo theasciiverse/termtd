@@ -21,8 +21,15 @@ var version = "dev"
 func main() {
 	buildinfo.Version = version
 	if len(os.Args) < 2 {
+		useStateDir(false)
 		play(nil)
 		return
+	}
+	switch os.Args[1] {
+	case "version", "--version", "-version", "help", "-h", "--help", "maps", "bench", "headless", "capture":
+	default:
+		// The save report never changes anything, so it moves no saves either.
+		useStateDir(os.Args[1] == "saves")
 	}
 	switch os.Args[1] {
 	case "version", "--version", "-version":
@@ -145,6 +152,12 @@ func main() {
 	default:
 		usage()
 		os.Exit(2)
+	}
+}
+
+func useStateDir(readOnly bool) {
+	if err := hiscore.UseStateDir(readOnly); err != nil {
+		die("%v", err)
 	}
 }
 

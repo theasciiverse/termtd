@@ -17,7 +17,7 @@ const MaxMazeEntries = 32
 type Table map[string]int
 
 func Path() (string, error) {
-	home, err := os.UserHomeDir()
+	home, err := saveDir()
 	if err != nil {
 		return "", err
 	}

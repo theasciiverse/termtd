@@ -10,7 +10,7 @@ import (
 // ResetProgress removes all current and legacy saves so old progress cannot
 // reappear through the rename fallback. Unrelated files are left untouched.
 func ResetProgress() error {
-	home, err := os.UserHomeDir()
+	home, err := saveDir()
 	if err != nil {
 		return err
 	}

@@ -28,7 +28,7 @@ type SaveReport struct {
 // Inspect reports compatibility with this build without creating, migrating,
 // repairing or rewriting saves. Missing saves are a normal first-run state.
 func Inspect() (SaveReport, error) {
-	home, err := os.UserHomeDir()
+	home, err := saveDir()
 	if err != nil {
 		return SaveReport{}, err
 	}

@@ -18,7 +18,7 @@ type Journal struct {
 }
 
 func JournalPath() (string, error) {
-	home, err := os.UserHomeDir()
+	home, err := saveDir()
 	if err != nil {
 		return "", err
 	}
