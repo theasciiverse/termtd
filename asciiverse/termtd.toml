@@ -1,0 +1,51 @@
+schema_version = 1
+id = "termtd"
+kind = "game"
+title = "termtd"
+description = "You are Grak, the Last Monster, and the heroes are coming for a dying dragon's hoard. Tower defense from the monsters' side: eleven defenders, twenty waves, a lair to walk and a journal to fill."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/termtd"
+provenance = "Ben Chapman of Kairuku Studios wrote termtd in the autumn of 2026: the engine and maps in one evening in September, then the story of Grak and Malgrath, and version 1.0 two weeks later."
+changes = "PATCHES.md"
+topics = ["tower-defense", "strategy", "fantasy", "story", "monsters", "campaign", "real-time", "mouse", "go"]
+genre = "tower defense"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# upstream's v1.4.4 tag (2026-10-17); PATCHES.md in theasciiverse/termtd
+[upstream]
+name = "Ben Chapman"
+url = "https://tty-games.itch.io/termtd"
+git = "https://github.com/0xbenc/termtd"
+
+# campaign, journal and scores in $XDG_STATE_HOME/termtd;
+# LOG_LEVEL=debug logs the session to stderr
+[exec]
+game = "termtd"
+args = []
+
+# below this every screen says "enlarge"; the maps draw at double size from
+# 92x32 up
+[min_terminal]
+cols = 62
+rows = 19
+
+# the 256 color palette, with half blocks for the pictures; keyboard or mouse
+[requires]
+utf8 = true
+color = "256"
+mouse = true
+
+# 100x30, asciiverse/record-preview.sh: the title, the opening film, the lair,
+# then waves 11 and 12 in the Sunken Garden, played by asciiverse/drive.py; the
+# still is the garden with a cannonball landing among mercenaries and wizards
+[media]
+cast = "asciiverse/termtd.cast"
+thumbnail_at = 24.0
+
+[release]
+source = "github"

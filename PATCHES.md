@@ -38,6 +38,9 @@ through Homebrew, itch.io or its own installer.
 - `.github/workflows/asciiverse-release.yml` (new): runs the tests, then makes
   av archives for Linux (static), macOS and Windows, each x86-64 and ARM64,
   plus SHA256SUMS, cross-built with cgo off on one runner.
+- `.github/workflows/asciiverse-smoke.yml`, `asciiverse/smoke-local.py` (new):
+  hub's smoke test on six machines against this repo's own release, for the
+  time before the title is in the public catalog.
 - `asciiverse/record-preview.sh`, `asciiverse/drive.py` (new): the catalog
   preview.
 - `asciiverse/termtd.toml`, `asciiverse/termtd.md`, `asciiverse/termtd.cast`
