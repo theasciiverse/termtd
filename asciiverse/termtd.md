@@ -1,10 +1,10 @@
-**THE HEROES ARE ON THE STAIRS. THE DRAGON CAN'T FIGHT ANYMORE. YOU HAVE A HAMMER.**
+**YOU'RE THE LAST MONSTER. THE HEROES ARE COMING. FOR ONCE, YOU'RE THE GOOD GUY.**
 
-Grak wakes in a ruined village, and no one answers when he calls. The next village is the same. In the capital, under the Rotunda, he finds the only one left: Malgrath, a dragon lying beside his hoard, too badly hurt to fight again. The heroes' guild burned the villages, and they're coming back for the rest. Grak is a carpenter. So he does what a carpenter does: he asks for timber, iron and a little of that gold, and he starts to build.
+Grak came to the capital to find somebody, anybody, who was left. He found Malgrath: a dragon on his hoard, too badly hurt to fight again. The heroes' guild has burned the villages, and it's coming back for the gold. Grak is a carpenter. So he asks for timber, iron and a little of that hoard, and starts to build.
 
-This is tower defense seen from the monsters' side. Twenty expeditions march down the road, and everyone who gets through takes a piece out of Malgrath. You spend his gold, grudgingly given, on the kin who come to help: an Orc Gunner who used to mend pots, a Frost Mage from the northern passes, two gnolls with slings and stolen chickens, goblin sappers who build mines out of old kettles, an ogre who hooks heroes and drags them back up the road for a second helping.
+It's **tower defense from the monsters' side, and it has a heart as big as a dragon**. Twenty expeditions march down the road, and everyone who gets through takes a piece out of Malgrath. Against them you've got an Orc Gunner who used to mend pots, a Frost Mage from the northern passes, two gnolls with slings and stolen chickens, goblin sappers who make mines out of old kettles, and an ogre who hooks heroes and drags them back up the road for a second helping.
 
-The guild learns, and so must you. Rogues dodge bullets until frost slows them. Paladin plate shrugs off shot and arrows, so bring the cannon. A Centurion's ward eats lightning. Kill a Necromancer and two Squires climb out of his robes. And in wave fifteen the others make room on the stairs for **the Player**, a champion worth six of Malgrath's hearts.
+And the guild learns! Rogues dodge bullets until frost slows them down. Paladins shrug off arrows, so bring the cannon. Kill a Necromancer, and two Squires climb out of his robes. And in wave fifteen everybody makes room on the stairs for **the Player**.
 
 - **Eleven defenders**, each upgraded twice: seven for the main roster and four specialists, the Runeforge, the Hookmaster, the Sappers and the Hex Witch, one of each per defense
 - **A lair to walk**: the Rotunda, the Rift, the Long Halls and the Sunken Garden, then Malgrath's own Heart, then the Unmapped Depths, whose roads are new every time you go in
@@ -12,7 +12,7 @@ The guild learns, and so must you. Rogues dodge bullets until frost slows them. 
 - **Three renowns**, easy, normal and hard, each with its own campaign, and relics for a defense where nobody got through
 - **Quick Play** for any map or a maze from a seed, with every defender ready and high scores to beat
 
-The first two defenses teach the whole roster, one recruit at a time, with the clock stopped while you think.
+The first two defenses teach you everything, one recruit at a time, with the clock stopped while you think.
 
 ## Controls
 
@@ -39,7 +39,7 @@ Green dots are sites you can afford, amber dots sites you can't yet. What you've
 
 ## History
 
-Ben Chapman started termtd on September 18, 2026, and had an engine, maps and a working balance that same evening. He took his pacing from Bloons Tower Defense 3, studying how its rounds introduce each new threat almost alone before mixing it into the crowd, and mapped those beats onto his own twenty waves. The story came next: towers became Grak's kin, the enemies became the guild, and the exit became a dragon with opinions about money. Version 1.0 was out two weeks after the first commit. It is written in Go with nothing but the standard library.
+Ben Chapman started termtd one evening in September 2026, and by bedtime it had an engine, maps and a working balance. Good pacing doesn't come by itself, so Ben went to school with a master, Bloons Tower Defense 3, and studied how it introduces each new threat almost alone before throwing it into the crowd. Then the story moved in. The towers became Grak's kin, the enemies became the guild, and the exit, which in most tower defense games is just a hole in the wall, became a dragon with opinions about money.
 
 ## Credits
 
